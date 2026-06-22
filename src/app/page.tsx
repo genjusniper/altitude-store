@@ -47,11 +47,21 @@ export default function Home() {
       <BentoFeatures />
       <GallerySection />
 
-      <footer className="px-6 md:px-20 py-10 border-t border-neutral-900/50 flex justify-between items-center text-sm text-neutral-500 bg-transparent backdrop-blur-sm">
+      <footer className="px-6 md:px-20 py-10 border-t border-neutral-900/50 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-neutral-500 bg-transparent backdrop-blur-sm">
         <p>© 2026 ALTITUDE. Engineered in Indonesia.</p>
-        <div className="flex gap-4">
-          <a href="#" className="hover:text-altitude-accent transition-colors">Instagram</a>
-          <a href="#" className="hover:text-altitude-accent transition-colors">Twitter</a>
+        <div className="flex flex-col md:flex-row items-center gap-6">
+          <a 
+            href="https://celestial-3d-portfolio-8q9w7m1ed-agus-salim.vercel.app" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="text-cyan-500 hover:text-cyan-400 font-mono tracking-widest text-xs border border-cyan-500/30 hover:border-cyan-500/80 px-4 py-2 bg-cyan-500/5 hover:bg-cyan-500/10 transition-all duration-300"
+          >
+            [ ARCHITECT: AGUS SALIM ]
+          </a>
+          <div className="flex gap-4">
+            <a href="#" className="hover:text-altitude-accent transition-colors">Instagram</a>
+            <a href="#" className="hover:text-altitude-accent transition-colors">Twitter</a>
+          </div>
         </div>
       </footer>
     </main>
