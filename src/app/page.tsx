@@ -51,7 +51,7 @@ export default function Home() {
         <p>© 2026 ALTITUDE. Engineered in Indonesia.</p>
         <div className="flex flex-col md:flex-row items-center gap-6">
           <a 
-            href="https://celestial-3d-portfolio-8q9w7m1ed-agus-salim.vercel.app" 
+            href="https://celestial-3d-portfolio.vercel.app" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="text-cyan-500 hover:text-cyan-400 font-mono tracking-widest text-xs border border-cyan-500/30 hover:border-cyan-500/80 px-4 py-2 bg-cyan-500/5 hover:bg-cyan-500/10 transition-all duration-300"
